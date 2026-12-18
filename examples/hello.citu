@@ -1,0 +1,7 @@
+// hello.citu - the smallest useful Citu program
+kaam int32 main() shuro
+    int32 x medalo 5;
+    likho("Hello from Citu!");
+    likho("x =", x);
+    wapas 0;
+khatam

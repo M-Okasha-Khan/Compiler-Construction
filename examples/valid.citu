@@ -1,0 +1,38 @@
+// valid.citu - variables, arithmetic, if/else, while, functions, recursion
+kaam int32 factorial(int32 n) shuro
+    agar (n <= 1) shuro
+        wapas 1;
+    khatam
+    wapas n * factorial(n - 1);
+khatam
+
+kaam bool isEven(int32 n) shuro
+    wapas n % 2 == 0;
+khatam
+
+kaam int32 main() shuro
+    int32 a medalo 4;
+    int32 b medalo 6;
+    int32 x;
+    x medalo a + 5 * b;          // arithmetic: 4 + 30
+    likho("x =", x);
+
+    agar (x > 10) shuro
+        likho("x is bigger than 10");
+    khatam
+    magar shuro
+        likho("x is 10 or less");
+    khatam
+
+    int32 i medalo 1;
+    int32 sum medalo 0;
+    jabtak (i <= 5) shuro
+        sum medalo sum + i;
+        i medalo i + 1;
+    khatam
+    likho("sum of 1..5 =", sum);
+
+    likho("5! =", factorial(5));
+    likho("is 10 even?", isEven(10));
+    wapas 0;
+khatam
