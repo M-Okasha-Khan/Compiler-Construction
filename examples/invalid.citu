@@ -1,0 +1,16 @@
+// invalid.citu - triggers several semantic / type errors, so NO executable is produced
+kaam int32 twice(int32 n) shuro
+    wapas n * 2;
+khatam
+
+kaam int32 main() shuro
+    int32 a medalo 3.5;          // float64 -> int32 narrowing
+    bool flag medalo 1;          // int32 -> bool
+    b medalo 10;                 // 'b' was never declared
+    agar (a) shuro               // condition must be bool
+        likho(missing);          // undeclared variable
+    khatam
+    int32 a;                     // duplicate declaration in same scope
+    likho(twice(1, 2));          // wrong number of arguments
+    likho(twice(sach));          // wrong argument type
+khatam                           // non-void function never returns
